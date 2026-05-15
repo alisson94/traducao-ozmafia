@@ -1,0 +1,7 @@
+/__pycache__
+/.vscode
+/texto original
+/texto traduzido
+.env
+progresso.json
+tokens.log
